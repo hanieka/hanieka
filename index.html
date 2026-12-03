@@ -44,6 +44,7 @@
   <link href="css/specimen_files/grid_12-825-55-15.css" rel="stylesheet" type="text/css">
   <link href="css/specimen_files/specimen_stylesheet.css" rel="stylesheet" type="text/css">
 </head>
+	
 
 <body id="page-top">
 	
@@ -72,9 +73,9 @@
   <header class="masthead bg-hero col-12" id="home">
     <div class="container">
 		<div style="position: absolute; bottom: 15%; left: 5%;">
-		<h3 class="text-left" style="padding-left:5px; padding-bottom: 18px;">Hi there! My name is</h3>
-		<h1 class="text-left mb-0">Hanieka<span style="font-family: Nudica Light Italic; font-size: 22px;"> (hah•NEE•kuh)</span></h1>
-		<h3 class="text-left" style="padding-left:5px;">I'm a graphic designer & brand strategist based in Boston.</h3>
+		<h3 class="text-left" style="padding-left:10px; padding-bottom: 50px; font-size:28px;">Hi there! My name is</h3>
+		<h1 class="text-left mb-0" style="font-size: 150px;">Hanieka<span style="font-family: Nudica Light Italic; font-size: 28px;"> (huh•KNEE•kuh)</span></h1>
+		<h3 class="text-left" style="padding-left:10px; padding-top:10px; font-size:28px;">I'm a <span class="alternating" style="color:#126842;" id="alternating-text"></span> based in Boston.</h3>
     </div></div>
   </header>
 		
@@ -912,6 +913,18 @@ document.addEventListener("DOMContentLoaded", function() {
     loader = document.getElementById('loader');
     loadNow(1);
 });
+			
+			
+const texts = ['graphic designer', 'creative project manager', 'brand strategist', 'photographer', 'videographer', 'social media manager','digital marketer','front-end developer','copywriter','beekeeper'];
+const element = document.querySelector('.alternating');
+let i = 0;
+const listener = e => {
+  i = i < texts.length - 1 ? i + 1 : 0;
+  element.innerHTML = texts[i];
+};
+element.innerHTML = texts[0];
+element.addEventListener('animationiteration', listener, false);
+
 		</script>
 		
 </body>
