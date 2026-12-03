@@ -43,6 +43,18 @@ html, body {
   resize: none;
 }
 
+.alternating {
+  animation-name: alternating-text;
+  animation-duration: 1s;
+  animation-iteration-count: infinite;
+  animation-timing-function: ease;
+}
+@keyframes alternating-text {
+  90% {
+    display: none;
+  }
+}
+
 .col-md-6.col-lg-6 {
     padding-left: 0px !important;
 	padding-right: 0px !important;
